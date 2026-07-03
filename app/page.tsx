@@ -23,20 +23,20 @@ import TestimonialsSlider from "./components/TestimonialsSlider";
 import MobileSlider from "./components/MobileSlider";
 
 const SERVICE_ICONS: Record<string, React.ReactNode> = {
-  "botox":             <Sparkles className="w-5 h-5" />,
-  "fillers":           <Droplets className="w-5 h-5" />,
+  "botox": <Sparkles className="w-5 h-5" />,
+  "fillers": <Droplets className="w-5 h-5" />,
   "laser-resurfacing": <Zap className="w-5 h-5" />,
-  "prp-therapy":       <FlaskConical className="w-5 h-5" />,
-  "chemical-peel":     <Layers className="w-5 h-5" />,
-  "microneedling":     <Activity className="w-5 h-5" />,
-  "hifu":              <Zap className="w-5 h-5" />,
-  "body-contouring":   <Activity className="w-5 h-5" />,
+  "prp-therapy": <FlaskConical className="w-5 h-5" />,
+  "chemical-peel": <Layers className="w-5 h-5" />,
+  "microneedling": <Activity className="w-5 h-5" />,
+  "hifu": <Zap className="w-5 h-5" />,
+  "body-contouring": <Activity className="w-5 h-5" />,
 };
 
 const TRAINER_BG: Record<string, string> = {
-  "dr-emma-wilson":   "linear-gradient(160deg, #1e0f2e 0%, #2d1a44 60%, #3a2258 100%)",
-  "dr-rafael-costa":  "linear-gradient(160deg, #0a1628 0%, #12243e 60%, #1a3052 100%)",
-  "dr-yuki-tanaka":   "linear-gradient(160deg, #2a0a14 0%, #3d1020 60%, #521630 100%)",
+  "dr-emma-wilson": "linear-gradient(160deg, #1e0f2e 0%, #2d1a44 60%, #3a2258 100%)",
+  "dr-rafael-costa": "linear-gradient(160deg, #0a1628 0%, #12243e 60%, #1a3052 100%)",
+  "dr-yuki-tanaka": "linear-gradient(160deg, #2a0a14 0%, #3d1020 60%, #521630 100%)",
   "dr-pierre-dubois": "linear-gradient(160deg, #0a1e1c 0%, #102e2a 60%, #1a3e38 100%)",
 };
 
@@ -167,9 +167,8 @@ export default function LandingPage() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <p className="text-[12px] font-semibold uppercase tracking-[0.25em] text-[#4F6359] mb-4">İki Dünya. Bir Platforma.</p>
             <h2 className="text-slate-900" style={{ fontFamily: "var(--font-montserrat)", fontSize: "clamp(40px, 6vw, 64px)", fontWeight: 600, lineHeight: 1 }}>
-              Yolunuzu seçin
+              Məqsədinizi seçin
             </h2>
           </motion.div>
 
@@ -195,10 +194,10 @@ export default function LandingPage() {
                 <div className="absolute inset-5 border border-white/[0.06] rounded-[16px]" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-20">
                   <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
-                    <circle cx="45" cy="45" r="40" stroke="#60776A" strokeWidth="0.5"/>
-                    <circle cx="45" cy="45" r="27" stroke="#60776A" strokeWidth="0.5"/>
-                    <rect x="39" y="20" width="12" height="50" rx="6" fill="#60776A" fillOpacity="0.4"/>
-                    <rect x="20" y="39" width="50" height="12" rx="6" fill="#60776A" fillOpacity="0.4"/>
+                    <circle cx="45" cy="45" r="40" stroke="#60776A" strokeWidth="0.5" />
+                    <circle cx="45" cy="45" r="27" stroke="#60776A" strokeWidth="0.5" />
+                    <rect x="39" y="20" width="12" height="50" rx="6" fill="#60776A" fillOpacity="0.4" />
+                    <rect x="20" y="39" width="50" height="12" rx="6" fill="#60776A" fillOpacity="0.4" />
                   </svg>
                 </div>
                 <div className="absolute top-5 left-5">
@@ -257,13 +256,13 @@ export default function LandingPage() {
                 <div className="absolute inset-5 border border-white/[0.06] rounded-[16px]" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-15">
                   <svg width="90" height="90" viewBox="0 0 90 90" fill="none">
-                    <circle cx="45" cy="45" r="40" stroke="#60776A" strokeWidth="0.5"/>
-                    <circle cx="45" cy="45" r="27" stroke="#60776A" strokeWidth="0.5"/>
-                    <path d="M20 50 L45 35 L70 50" stroke="#60776A" strokeWidth="1" fill="none"/>
-                    <path d="M30 50 L30 65" stroke="#60776A" strokeWidth="1"/>
-                    <path d="M60 50 L60 65" stroke="#60776A" strokeWidth="1"/>
-                    <path d="M30 65 L60 65" stroke="#60776A" strokeWidth="1"/>
-                    <rect x="38" y="55" width="14" height="10" fill="#60776A" fillOpacity="0.3"/>
+                    <circle cx="45" cy="45" r="40" stroke="#60776A" strokeWidth="0.5" />
+                    <circle cx="45" cy="45" r="27" stroke="#60776A" strokeWidth="0.5" />
+                    <path d="M20 50 L45 35 L70 50" stroke="#60776A" strokeWidth="1" fill="none" />
+                    <path d="M30 50 L30 65" stroke="#60776A" strokeWidth="1" />
+                    <path d="M60 50 L60 65" stroke="#60776A" strokeWidth="1" />
+                    <path d="M30 65 L60 65" stroke="#60776A" strokeWidth="1" />
+                    <rect x="38" y="55" width="14" height="10" fill="#60776A" fillOpacity="0.3" />
                   </svg>
                 </div>
                 <div className="absolute top-5 left-5">
@@ -409,10 +408,10 @@ export default function LandingPage() {
                     <div className="absolute inset-5 border border-white/[0.07] rounded-[12px] pointer-events-none" />
                     <div className="absolute inset-0 flex items-center justify-center opacity-15 pointer-events-none">
                       <svg width="70" height="70" viewBox="0 0 70 70" fill="none">
-                        <circle cx="35" cy="35" r="32" stroke="#60776A" strokeWidth="0.5"/>
-                        <circle cx="35" cy="35" r="21" stroke="#60776A" strokeWidth="0.5"/>
-                        <line x1="35" y1="10" x2="35" y2="60" stroke="#60776A" strokeWidth="0.75"/>
-                        <line x1="10" y1="35" x2="60" y2="35" stroke="#60776A" strokeWidth="0.75"/>
+                        <circle cx="35" cy="35" r="32" stroke="#60776A" strokeWidth="0.5" />
+                        <circle cx="35" cy="35" r="21" stroke="#60776A" strokeWidth="0.5" />
+                        <line x1="35" y1="10" x2="35" y2="60" stroke="#60776A" strokeWidth="0.75" />
+                        <line x1="10" y1="35" x2="60" y2="35" stroke="#60776A" strokeWidth="0.75" />
                       </svg>
                     </div>
                     <div className="absolute top-4 left-4">
@@ -431,7 +430,7 @@ export default function LandingPage() {
                     <div className="grid grid-cols-3 gap-2 py-4 border-y border-slate-100 mb-5">
                       {[
                         { v: `${trainer.experience}il`, l: "Təcrübə" },
-                        { v: `${(trainer.students/1000).toFixed(1)}k`, l: "Tələbə" },
+                        { v: `${(trainer.students / 1000).toFixed(1)}k`, l: "Tələbə" },
                         { v: `${trainer.rating}★`, l: "Reytinq" },
                       ].map((s, j) => (
                         <div key={s.l} className={`text-center ${j > 0 ? "border-l border-slate-100" : ""}`}>
